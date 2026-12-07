@@ -1488,7 +1488,7 @@ body {
       <div class="brand-logo" style="flex-direction:column;line-height:1;gap:1px;"><span style="font-size:9px;">🎄</span><span>LJ</span></div>
       <div>
         <div class="brand-title">Luuvy Jasdor</div>
-        <div class="brand-sub">Order Kopi Kenangan • <span id="topbarAdminStatusBadge" style="display:inline-flex;align-items:center;gap:4px;font-weight:800;padding:1px 8px;border-radius:999px;background:#DCFCE7;color:#15803D;font-size:10.5px;">🟢 Admin Online</span> <span id="syncStatusPill" style="margin-left:4px;font-size:10.5px;"><span style="color:#059669;font-weight:700;">• Tersinkron (00.10)</span></span></div>
+        <div class="brand-sub">Order Kopi Kenangan • <span id="topbarAdminStatusBadge" style="display:inline-flex;align-items:center;gap:4px;font-weight:800;padding:1px 8px;border-radius:999px;background:#DCFCE7;color:#15803D;font-size:10.5px;">🟢 Admin Online</span> <span id="syncStatusPill" style="margin-left:4px;font-size:10.5px;"><span style="color:#059669;font-weight:700;">• Tersinkron (00.35)</span></span></div>
       </div>
     </div>
     <div class="top-actions">
@@ -3426,7 +3426,13 @@ body {
       <div class="modal-title">⭐ Testimoni Pembeli Luuvy Jasdor</div>
       <button type="button" class="modal-close" onclick="closeModal('testimoniModal')" aria-label="Tutup">✕</button>
     </div>
-    <div class="modal-body" id="testimoniModalBody"></div>
+    <div class="modal-body" id="testimoniModalBody">
+        <div class="empty-state">
+          <div style="font-size:42px;margin-bottom:8px;">📸</div>
+          <div style="font-weight:800;color:var(--brown-900);margin-bottom:4px;">Belum Ada Foto Testimoni</div>
+          <div style="font-size:12.5px;">Admin belum mengunggah bukti foto testimoni. Silakan cek kembali nanti ya!</div>
+        </div>
+      </div>
     <div class="modal-footer">
       <button type="button" class="primary-btn" onclick="closeModal('testimoniModal')">Tutup</button>
     </div>
@@ -3565,7 +3571,7 @@ body {
         Tempel <b>URL Web App Google Apps Script</b> di bawah ini agar perubahan stok, diskon, dan menu di 1 perangkat otomatis sinkron ke semua perangkat &amp; pembeli.
       </div>
       <div style="display:flex;gap:8px;margin-bottom:9px;flex-wrap:wrap;">
-        <input type="url" id="setSyncUrl" class="text-input" style="flex:1;min-width:220px;" placeholder="https://script.google.com/macros/s/xxxxx/exec" value="https://script.google.com/macros/s/AKfycbygUIF6wakJaSnKV_9NfXSlsLWDUGiweFPKqstCo6V9E_GUtNT8GmNI67ipWtX12vCtzA/exec">
+        <input type="url" id="setSyncUrl" class="text-input" style="flex:1;min-width:220px;" placeholder="https://script.google.com/macros/s/xxxxx/exec" value="https://script.google.com/macros/s/AKfycbwAnwioVyQzUiZ5U33IHLCFQrBYshXvvHvawwUZVzc8Q-z4hdJ5JcMEompRMA2ahipaHA/exec">
         <button type="button" class="btn-small" onclick="saveAndConnectSheets()">💾 Simpan &amp; Hubungkan</button>
       </div>
       <div style="display:flex;gap:7px;flex-wrap:wrap;">
@@ -3691,7 +3697,7 @@ function hashCred(val) {
 
 // ==================== PENGATURAN SINKRONISASI GOOGLE SHEETS ====================
 // Tempel URL Web App Google Apps Script di dalam tanda kutip di bawah ini (atau lewat Panel Penjual -> Pengaturan -> Export HTML):
-const DEFAULT_SYNC_URL = "https://script.google.com/macros/s/AKfycbygUIF6wakJaSnKV_9NfXSlsLWDUGiweFPKqstCo6V9E_GUtNT8GmNI67ipWtX12vCtzA/exec";
+const DEFAULT_SYNC_URL = "https://script.google.com/macros/s/AKfycbwAnwioVyQzUiZ5U33IHLCFQrBYshXvvHvawwUZVzc8Q-z4hdJ5JcMEompRMA2ahipaHA/exec";
 
 // ==================== DEFAULT DATA ====================
 const STORAGE_KEY = "luuvy_jasdor_v19_state";
